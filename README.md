@@ -12,4 +12,4 @@
 ---
 ## 🧠 About Me
 
-I am an entry-level cybersecurity professional with strong attention to detail and strong critical thinking and problem-solving skills. I am interested in learning how to identify security risks, threats, and vulnerabilities, and in contributing to the protection of systems, data, and people. I value maintaining a strong security posture and demonstrate resilience under pressure to support organizations in reducing risks and protecting information.
+I am an entry-level cybersecurity professional with strong attention to detail, critical thinking, and problem-solving skills. Curious and passionate about solving problems, I find cybersecurity a challenging and engaging field, like a large puzzle I enjoy solving. I am eager to learn how to identify security risks, threats, and vulnerabilities, contributing to the protection of systems, data, and people, while upholding ethics, responsibility, and resilience under pressure.
