@@ -1,7 +1,8 @@
-<h1 align="center">👋 Rafaella Dunker</h1>
+# 👋 Rafaella Dunker
+
 <p align="center">
   <b>Cybersecurity Student</b><br>
-  Skills in Linux, SQL and Python - SIEM tools 
+  Skills in Linux, SQL and Python - SIEM tools
 </p>
 
 <p align="center">
@@ -10,6 +11,11 @@
 </p>
 
 ---
+
 ## 🧠 About Me
 
 I am an entry-level cybersecurity professional with strong attention to detail, critical thinking, and problem-solving skills. Curious and passionate about solving problems, I find cybersecurity a challenging and engaging field, like a large puzzle I enjoy solving. I am eager to learn how to identify security risks, threats, and vulnerabilities, contributing to the protection of systems, data, and people, while upholding ethics, responsibility, and resilience under pressure.
+
+## 📜 Certificates
+
+- Google Cybersecurity Professional Certificate
